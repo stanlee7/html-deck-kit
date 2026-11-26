@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>html-deck-kit 데모</title>
+<style>
+body{margin:0;background:#e9ecf1;font-family:system-ui,-apple-system,'Apple SD Gothic Neo','Noto Sans KR',sans-serif;color:#1c2330}
+section{width:960px;height:540px;box-sizing:border-box;margin:16px auto;padding:48px 56px;background:#fff;position:relative;overflow:hidden;box-shadow:0 2px 12px rgba(0,0,0,.15)}
+h1{font-size:44px;margin:0 0 18px;line-height:1.2} h2{font-size:34px;margin:0 0 20px}
+p,li{font-size:22px;line-height:1.6;margin:6px 0} .pn{position:absolute;left:56px;bottom:26px;font-size:16px;color:#6b7686}
+.req{background:#f3f6fc;border-left:6px solid #2459d6;padding:16px 20px;font-size:21px;line-height:1.6;margin-top:18px}
+.big{font-size:60px;font-weight:800;color:#2459d6;margin-top:26px}
+</style>
+</head>
+<body>
+<section><h1>HTML 한 장을<br>쪽으로 넘겨 보기</h1><p>이 페이지의 모든 쪽은 평범한 section 태그입니다.</p><p>아래 막대와 키보드로 넘겨 보세요. 이 내용은 지어낸 데모입니다.</p><div class="pn">1</div></section>
+<section><h2>넘기는 방법</h2><ul><li>키보드: 좌우 화살표, PageUp, PageDown, Home, End</li><li>휴대폰: 좌우로 밀기</li><li>막대: 이전, 쪽 고르기, 다음</li><li>F 키: 전체화면</li></ul><div class="pn">2</div></section>
+<section><h2>복사 버튼</h2><p>파란 상자의 복사 버튼을 누르면 줄바꿈 그대로 복사됩니다.</p><div class="req">다음 표를 읽고 세 줄로 요약해 줘.<br>1줄: 가장 큰 숫자<br>2줄: 가장 작은 숫자<br><br>3줄: 눈에 띄는 점 하나</div><div class="pn">3</div></section>
+<section><h2>한 쪽씩, 이어서</h2><p>오른쪽 아래 「이어 보기」를 누르면 세로로 이어진 보통 페이지가 됩니다.</p><p>주소 끝의 #3은 지금 쪽 번호입니다. 새로고침해도 그 쪽에서 시작합니다.</p><div class="big">#3</div><div class="pn">4</div></section>
+<section><h2>내 HTML에 붙이기</h2><div class="req">node cli.mjs 내교안.html -o 내교안.deck.html</div><p>또는 body 끝에 script 한 줄을 넣으면 됩니다.</p><div class="req">&lt;script src="deck-kit.js"&gt;&lt;/script&gt;</div><div class="pn">5</div></section>
+</body>
+</html>

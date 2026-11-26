@@ -1,0 +1,14 @@
+{
+  "name": "html-deck-kit",
+  "version": "0.1.0",
+  "description": "아무 HTML에 복사 버튼, 한 쪽씩 넘겨 보기, 전체화면을 붙이는 한 파일 스크립트와 CLI",
+  "type": "module",
+  "bin": { "html-deck-kit": "cli.mjs" },
+  "scripts": {
+    "test": "node --test test/cli.test.mjs",
+    "test:browser": "node test/browser.test.mjs",
+    "demo": "node cli.mjs demo/source.html -o docs/index.html"
+  },
+  "license": "MIT",
+  "engines": { "node": ">=18" }
+}
